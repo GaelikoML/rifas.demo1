@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Rifa de Motos 🔥</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+            text-align: center;
+        }
+
+        .contenedor {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .moto {
+            background: #222;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background: #ff0000;
+            color: white;
+        }
+
+        button:hover {
+            background: #cc0000;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🔥 RIFA DE MOTOS 🔥</h1>
+
+    <div class="contenedor">
+        <div class="moto">
+            <img src="moto1.jpg" alt="Moto 1">
+            <br>
+            <button onclick="window.location.href='moto1.html'">
+                Comprar boleto
+            </button>
+        </div>
+
+        <div class="moto">
+            <img src="moto2.jpg" alt="Moto 2">
+            <br>
+            <button onclick="window.location.href='moto2.html'">
+                Comprar boleto
+            </button>
+        </div>
+    </div>
+
+</body>
+</html>
